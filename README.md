@@ -1,16 +1,24 @@
-## Hi there 👋
+### 👋 Hey there, welcome to my GitHub ! 
 
-<!--
-**Kaizer1902/Kaizer1902** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Cybersecurity and computer systems student** based in Belgium 🇧🇪.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### My Background & Skills 
+
+I am currently a ***beginner in programming** and actively learning **Python** and **C**, with a strong focus on understanding how things work under the hood.
+
+My background is mainly oriented toward **networking and system administration**: 
+
+* Working with **Linux** and **Windows** environments (including Active Directory).
+* **Virtualization** and network infrastructure.
+* I enjoy experimenting through labs and **hands-on projects**.
+
+###  My Goals 
+
+I’m deeply interested in **cybersecurity** (both defensive and offensive aspects) and I believe the best way to learn is by **building, breaking, fixing, and learning again**!
+
+My goal is to grow step by step toward becoming an **Ethical Hacker** or **Security Engineer**, while continuously improving my technical skills through practice and self-learning.
+
+---
+
